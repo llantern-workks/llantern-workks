@@ -6,6 +6,13 @@
 **О бебе: та ничо я ни умею**
 Помогает етот -> <img src="https://cdn.simpleicons.org/deepseek/4D6BFE" width="32" height="32" alt="DeepSeek">
 
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=llantern-workks&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/llantern-workks"
+  width="600"
+  height="300"
+/>
+</a>
 <!--
 <div>
   <picture>
